@@ -90,8 +90,8 @@ export const ETAPAS: Etapa[] = [
     texto:
       "Aprofundamento e preparação para as escolhas que vêm depois da escola.",
     marcador: "bg-deep",
-    foto: "/fotos/medio-arte.webp",
-    alt: "Alunos mais velhos pintando sentados ao ar livre",
+    foto: "/fotos/medio-laboratorio.webp",
+    alt: "Alunas do Ensino Médio do CECAB fazendo um experimento no laboratório de ciências",
     titulo: "Aprofundar e se preparar para o que vem depois.",
     intro:
       "No Ensino Médio, o aluno aprofunda os conteúdos e começa a desenhar o próprio caminho, com orientação para fazer escolhas conscientes.",

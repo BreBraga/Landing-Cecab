@@ -30,9 +30,9 @@ export function Proposta() {
             className="absolute inset-[25px_30px_10px_40px] rotate-3 rounded-[45%_45%_25px_25px] bg-soft"
           />
           <Foto
-            src="/fotos/aula-pintura.webp"
-            alt="Alunos do CECAB pintando em uma mesa colorida durante a aula"
-            position="50% 45%"
+            src="/fotos/proposta-desenho.webp"
+            alt="Crianças do CECAB, vistas de cima, colorindo atividades com lápis de cor em sala de aula"
+            position="50% 40%"
             className="absolute inset-[0_10px_0_0] rounded-[160px_35px_160px_35px] border-[10px] border-cream bg-[#d5e3f2]"
           />
           <span className="absolute -left-2 bottom-[35px] -rotate-[8deg] rounded-full border-[3px] border-blue bg-white px-[18px] py-2.5 font-extrabold text-blue md:-left-5">
