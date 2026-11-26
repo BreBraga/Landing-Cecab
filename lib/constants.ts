@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = "5500000000000"; // placeholder: substituir pelo número real do CECAB
+export const WHATSAPP_NUMBER = "5521966352352"; // (21) 96635-2352
 
 export function whatsappLink(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
