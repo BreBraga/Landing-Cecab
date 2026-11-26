@@ -13,13 +13,13 @@ export const FOTOS_UNIDADES: Record<string, FotoUnidade[]> = {
     },
   ],
   Centro: [
-    { src: `${pasta("centro")}/fachada.webp`, alt: "Fachada da unidade Centro" },
     { src: `${pasta("centro")}/01.webp`, alt: "Recepção da unidade Centro, com o letreiro CECAB" },
     { src: `${pasta("centro")}/02.webp`, alt: "Balcão da secretaria da unidade Centro" },
     { src: `${pasta("centro")}/03.webp`, alt: "Auditório com cadeiras azuis e projetor" },
     { src: `${pasta("centro")}/04.webp`, alt: "Brinquedoteca com escorregador e piscina de bolinhas" },
     { src: `${pasta("centro")}/05.webp`, alt: "Sala de aula com carteiras verdes e murais coloridos" },
     { src: `${pasta("centro")}/06.webp`, alt: "Estúdio de gravação com ring light" },
+    { src: `${pasta("centro")}/fachada.webp`, alt: "Fachada da unidade Centro" },
   ],
   Japeri: [
     { src: `${pasta("japeri")}/03.webp`, alt: "Fachada da unidade Japeri" },
