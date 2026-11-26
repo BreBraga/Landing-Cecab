@@ -49,16 +49,17 @@ export const ETAPAS: Etapa[] = [
     cta: "Agendar uma visita",
   },
   {
-    slug: "ensino-fundamental",
-    fase: "Ensino Fundamental",
+    slug: "fundamental-1",
+    fase: "Fundamental 1",
     verbo: "Construir",
-    texto: "Conhecimento, autonomia e valores se consolidam a cada ano.",
+    texto:
+      "Do 1º ao 5º ano, a base da leitura, da escrita e do cálculo se consolida.",
     marcador: "bg-blue",
     foto: "/fotos/fundamental-quadro.webp",
-    alt: "Alunos do Ensino Fundamental resolvendo contas no quadro branco",
+    alt: "Alunos do Fundamental 1 resolvendo contas no quadro branco",
     titulo: "Base sólida para crescer com autonomia.",
     intro:
-      "No Ensino Fundamental, o aluno constrói a base do conhecimento e ganha, ano a ano, mais autonomia e responsabilidade pela própria aprendizagem.",
+      "No Fundamental 1, do 1º ao 5º ano, o aluno constrói a base do conhecimento e ganha, ano a ano, mais autonomia e responsabilidade pela própria aprendizagem.",
     destaques: [
       {
         titulo: "Leitura, escrita e cálculo",
@@ -84,12 +85,48 @@ export const ETAPAS: Etapa[] = [
     cta: "Agendar uma visita",
   },
   {
+    slug: "fundamental-2",
+    fase: "Fundamental 2",
+    verbo: "Ampliar",
+    texto:
+      "Do 6º ao 9º ano, novas disciplinas, mais autonomia e o olhar para o mundo se amplia.",
+    marcador: "bg-deep",
+    foto: "/fotos/proximos-passos.webp",
+    alt: "Aluno do CECAB sorrindo e fazendo sinal de positivo durante atividade",
+    titulo: "Ampliar horizontes e ganhar autonomia.",
+    intro:
+      "No Fundamental 2, do 6º ao 9º ano, o aluno encontra um professor para cada disciplina, aprofunda os conteúdos e assume mais responsabilidade pela própria rotina de estudos.",
+    destaques: [
+      {
+        titulo: "Um professor por disciplina",
+        texto:
+          "Cada área do conhecimento ganha mais profundidade, com professores dedicados a ela.",
+      },
+      {
+        titulo: "Inglês no dia a dia",
+        texto:
+          "O ensino bilíngue segue ampliando a comunicação e o contato com novas culturas.",
+      },
+      {
+        titulo: "Projetos e eventos",
+        texto:
+          "Joginpe, Folclore, passeios e apresentações em que o aluno participa e lidera.",
+      },
+      {
+        titulo: "Organização e responsabilidade",
+        texto:
+          "O aluno aprende a planejar os estudos, cumprir prazos e trabalhar em equipe.",
+      },
+    ],
+    cta: "Agendar uma visita",
+  },
+  {
     slug: "ensino-medio",
     fase: "Ensino Médio",
     verbo: "Preparar",
     texto:
       "Aprofundamento e preparação para as escolhas que vêm depois da escola.",
-    marcador: "bg-deep",
+    marcador: "border-[7px] border-orange bg-white",
     foto: "/fotos/medio-laboratorio.webp",
     alt: "Alunas do Ensino Médio do CECAB fazendo um experimento no laboratório de ciências",
     titulo: "Aprofundar e se preparar para o que vem depois.",
@@ -118,39 +155,5 @@ export const ETAPAS: Etapa[] = [
       },
     ],
     cta: "Agendar uma visita",
-  },
-  {
-    slug: "proximos-passos",
-    fase: "Próximos passos",
-    verbo: "Seguir",
-    texto:
-      "Faculdade, curso técnico ou trabalho: o aluno escolhe o próprio rumo, com base para decidir.",
-    marcador: "border-[7px] border-orange bg-white",
-    foto: "/fotos/proximos-passos.webp",
-    alt: "Aluno sorrindo e fazendo sinal de positivo durante atividade",
-    titulo: "Escolher o próprio rumo, com base para decidir.",
-    intro:
-      "A formação no CECAB prepara o aluno para seguir o caminho que escolher depois da escola, levando conhecimento e valores para a vida.",
-    destaques: [
-      {
-        titulo: "Faculdade",
-        texto: "Base acadêmica para seguir para o ensino superior.",
-      },
-      {
-        titulo: "Curso técnico",
-        texto: "Preparação para começar uma formação profissional.",
-      },
-      {
-        titulo: "Mercado de trabalho",
-        texto:
-          "Responsabilidade, comunicação e trabalho em equipe para os primeiros passos na carreira.",
-      },
-      {
-        titulo: "Valores para a vida",
-        texto:
-          "Respeito, honestidade e empatia acompanham o aluno em qualquer caminho.",
-      },
-    ],
-    cta: "Falar com a escola",
   },
 ];
