@@ -1,7 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import { WHATSAPP_URL } from "@/lib/constants";
 import { PillButton } from "./ui/PillButton";
-import { Foto } from "./ui/Foto";
 import { RingWord } from "./ui/RingWord";
 
 const TAG = "absolute z-[5] whitespace-nowrap rounded-full px-[14px] py-2.5 text-[10px] font-extrabold sm:px-[18px] sm:py-3 sm:text-[13px]";
@@ -58,12 +57,14 @@ export function Hero() {
           className="rise relative h-[450px] sm:h-[530px] lg:h-[640px]"
           style={{ animationDelay: "300ms" }}
         >
-          <Foto
-            src="/fotos/hero-leitura.webp"
-            alt="Duas alunas do CECAB sorrindo enquanto leem juntas sentadas na grama"
-            position="50% 38%"
-            priority
-            className="absolute bottom-0 right-[-3%] h-[91%] w-[91%] rounded-[46%_46%_40px_40px] bg-soft [clip-path:polygon(8%_0,100%_7%,95%_100%,0_100%,0_16%)]"
+          <img
+            src="/fotos/hero-amigas.webp"
+            alt="Ilustração de duas alunas do CECAB, de uniforme, lendo um livro juntas sentadas no chão"
+            width={1492}
+            height={1024}
+            fetchPriority="high"
+            decoding="async"
+            className="absolute bottom-0 right-[-6%] z-[1] w-[112%] max-w-none sm:right-0 sm:w-[92%] lg:right-[-6%] lg:w-[112%] drop-shadow-[0_30px_40px_rgba(5,46,99,0.45)]"
           />
           <img
             src="/cube.png"
@@ -82,7 +83,7 @@ export function Hero() {
           <span className={`${TAG} bottom-[55px] right-[10px] -rotate-[4deg] bg-yellow text-deep`}>
             Matrículas 2027 ✦
           </span>
-          <div className="absolute bottom-[55px] left-[-18px] z-[5] hidden w-[205px] rounded-[24px] bg-white/[0.92] px-[22px] py-5 text-deep shadow-[0_22px_50px_#052e6340] sm:block">
+          <div className="absolute left-[-40px] top-[300px] z-[5] hidden w-[180px] rounded-[24px] bg-white/[0.92] px-[22px] py-5 text-deep shadow-[0_22px_50px_#052e6340] lg:block">
             <strong className="block font-display text-[45px] font-bold leading-none text-blue">
               4
             </strong>
