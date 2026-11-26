@@ -13,6 +13,7 @@ export const FOTOS_UNIDADES: Record<string, FotoUnidade[]> = {
     },
   ],
   Centro: [
+    { src: `${pasta("centro")}/fachada.webp`, alt: "Fachada da unidade Centro" },
     { src: `${pasta("centro")}/01.webp`, alt: "Recepção da unidade Centro, com o letreiro CECAB" },
     { src: `${pasta("centro")}/02.webp`, alt: "Balcão da secretaria da unidade Centro" },
     { src: `${pasta("centro")}/03.webp`, alt: "Auditório com cadeiras azuis e projetor" },
