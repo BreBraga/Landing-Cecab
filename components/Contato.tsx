@@ -40,9 +40,9 @@ export function Contato() {
           </div>
 
           <Foto
-            src="/fotos/unidades/nova-iguacu/01.webp"
-            alt="Fachada do CECAB com o letreiro da escola e a frase: o futuro do seu filho começa aqui"
-            position="50% 50%"
+            src="/fotos/unidades/centro/fachada.webp"
+            alt="Fachada da unidade Centro do CECAB, com a faixa Um novo rumo na educação"
+            position="62% 50%"
             className="absolute -bottom-[30px] right-[3%] hidden h-[520px] w-[400px] rounded-[220px_220px_35px_35px] border-[10px] border-blue bg-soft lg:flex xl:w-[430px]"
           />
         </div>
